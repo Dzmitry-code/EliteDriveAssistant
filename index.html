@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Drive & Assistant | Люксовые перевозки</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=2070'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <nav class="fixed w-full z-50 px-8 py-6 flex justify-between items-center bg-black/50 backdrop-blur-md">
+        <div class="text-2xl font-bold tracking-widest text-gold-500">ELITE <span class="text-gray-400">DRIVE</span></div>
+        <div class="hidden md:flex space-x-8 uppercase text-xs tracking-widest font-semibold">
+            <a href="#services" class="hover:text-gray-400 transition">Услуги</a>
+            <a href="#fleet" class="hover:text-gray-400 transition">Автопарк</a>
+            <a href="#about" class="hover:text-gray-400 transition">О нас</a>
+            <a href="#contact" class="hover:text-gray-400 transition">Контакты</a>
+        </div>
+        <button class="border border-white px-6 py-2 text-xs uppercase hover:bg-white hover:text-black transition">Заказать</button>
+    </nav>
+
+    <section class="h-screen hero-gradient flex items-center justify-center text-center px-4">
+        <div class="max-w-4xl">
+            <h1 class="text-5xl md:text-7xl mb-6">Больше, чем просто поездка.</h1>
+            <p class="text-xl md:text-2xl font-light text-gray-300 mb-10">Люксовые автомобили с профессиональным водителем и личным ассистентом для решения ваших задач в пути.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#contact" class="bg-white text-black px-10 py-4 font-bold uppercase text-sm hover:bg-gray-200 transition">Забронировать сейчас</a>
+                <a href="#services" class="border border-white px-10 py-4 font-bold uppercase text-sm hover:bg-white hover:text-black transition">Наши возможности</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-8 bg-zinc-950">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl mb-4">Премиальный сервис</h2>
+                <div class="w-20 h-1 bg-white mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="p-8 border border-zinc-800 hover:border-white transition group">
+                    <h3 class="text-2xl mb-4">Бизнес-шаттл</h3>
+                    <p class="text-gray-400 mb-6">Трансферы на Mercedes-Benz S-Class и Maybach. Пунктуальность и безупречный этикет вождения.</p>
+                </div>
+                <div class="p-8 border border-zinc-800 hover:border-white transition">
+                    <h3 class="text-2xl mb-4">Личный ассистент</h3>
+                    <p class="text-gray-400 mb-6">Бронирование ресторанов, подготовка документов, организация встреч и выполнение поручений, пока вы в пути.</p>
+                </div>
+                <div class="p-8 border border-zinc-800 hover:border-white transition">
+                    <h3 class="text-2xl mb-4">Мобильный офис</h3>
+                    <p class="text-gray-400 mb-6">Высокоскоростной Wi-Fi, напитки, свежая пресса и полная конфиденциальность для вашей работы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-black border-y border-zinc-800">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <span class="text-xs uppercase tracking-[0.3em] text-gray-500">Coming Soon</span>
+            <h2 class="text-3xl mt-4 mb-6">Интеллектуальное управление временем</h2>
+            <p class="text-gray-400 italic text-lg">Мы интегрируем ИИ-ассистента в нашу систему, чтобы ваши запросы обрабатывались мгновенно 24/7.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-8">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-4xl text-center mb-12">Оставить заявку</h2>
+            <form id="leadForm" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Ваше имя" class="bg-transparent border-b border-zinc-700 py-3 focus:border-white outline-none transition w-full">
+                    <input type="tel" placeholder="Телефон" class="bg-transparent border-b border-zinc-700 py-3 focus:border-white outline-none transition w-full">
+                </div>
+                <textarea placeholder="Ваши пожелания (маршрут, задачи для ассистента)" rows="4" class="bg-transparent border-b border-zinc-700 py-3 focus:border-white outline-none transition w-full"></textarea>
+                <button type="submit" class="w-full bg-white text-black py-4 font-bold uppercase tracking-widest hover:bg-gray-200 transition">Отправить запрос</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 px-8 border-t border-zinc-900 text-center text-gray-600 text-sm">
+        <p>&copy; 2025 ELITE DRIVE & ASSISTANT. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
